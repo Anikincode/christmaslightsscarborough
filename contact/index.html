@@ -70,12 +70,8 @@
 
   <section class="theme-light" aria-label="Quote request">
     <div class="wrap contact-grid">
-      <form class="form" action="https://formsubmit.co/<your-inbox>" method="POST" enctype="multipart/form-data">
-        
-        <input type="hidden" name="_subject" value="Quote request from christmaslightsscarborough.ca">
-        <input type="hidden" name="_next" value="https://christmaslightsscarborough.ca/contact/thanks/">
-        <input type="hidden" name="_template" value="table">
-        
+      <form class="form" action="https://site-leads.anikin-tech.workers.dev/api/quote" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="site" value="christmaslightsscarborough.ca">
         <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="form-row">
@@ -156,7 +152,7 @@
 
         <div>
           <button class="btn btn-primary" type="submit">Send my quote request<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <p class="hint muted small" style="margin-top:12px">This form is sent by email through FormSubmit, a form service. We use your details only to reply to your request.</p>
+          <p class="hint muted small" style="margin-top:12px">Your request reaches us by email. We use your details only to reply, and photos are deleted after 90 days.</p>
         </div>
       </form>
 
