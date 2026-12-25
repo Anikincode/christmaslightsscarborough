@@ -1,4 +1,4 @@
-// etobicokelights.com — mobile menu, the home hero cross-fade and colour tabs, and the length planner (length guide page).
+// Mobile menu, the home hero cross-fade and colour tabs, and the length planner (length guide page).
 (() => {
   // ---- Mobile menu ----
   const menuBtn = document.querySelector(".menu-btn");

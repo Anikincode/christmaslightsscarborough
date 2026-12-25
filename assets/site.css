@@ -1,5 +1,4 @@
-/* etobicokelights.com. Design clone (Kirill, 2026-11-01): values extracted from the design reference with getComputedStyle.
-   The spec is in the client folder (strategy/, 2026-11-01 clone spec). Words, photos and claims are this business's own.
+/* Site styles.
    Sections set a theme: theme-light = page black, theme-dark and theme-cream = the alternate panel. Components read
    --fg / --card / --field, so the same card works in either. */
 /* Self-hosted Poppins (latin subsets from Google Fonts): Google Fonts' CSS was render-blocking and put mobile LCP at
@@ -159,7 +158,6 @@ nav.primary .sub a:hover, nav.primary .sub a[aria-current="page"] { background: 
 
 /* Inner page hero: a night photo faded behind the title */
 .page-head { position: relative; padding: 120px 0 80px; overflow: hidden; background: var(--bg); }
-.page-head::before { content: ""; position: absolute; inset: 0; background: url("/assets/img/jobs/hero-warm-white-night.jpg") 60% 30% / cover no-repeat; opacity: 0.35; }
 .page-head::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 8, 13, 0.3), var(--bg)); }
 .page-head .wrap { position: relative; z-index: 1; }
 .page-head .lead { max-width: 680px; font-size: 1.1rem; color: #D6D9E4; }
@@ -295,6 +293,7 @@ ol.steps p { margin: 0; color: var(--muted); }
 ol.steps-cards { gap: 22px; }
 ol.steps-cards li { grid-template-columns: 1fr; gap: 0; padding: 30px; }
 ol.steps-cards li::before { width: 42px; margin-bottom: 18px; }
+ol.steps-cards li { align-content: start; }
 
 ul.checks { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
 ul.checks li { display: grid; grid-template-columns: 22px 1fr; gap: 12px; }
@@ -380,6 +379,7 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 .honey { position: absolute; left: -9999px; }
 @media (max-width: 560px) { .form { padding: 22px; } .form-row { grid-template-columns: 1fr; } }
 .contact-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 56px; align-items: start; }
+.contact-grid > * { min-width: 0; }
 .home-contact { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start; }
 @media (max-width: 900px) { .contact-grid, .home-contact { grid-template-columns: 1fr; gap: 36px; } }
 .contact-lines { margin: 24px 0; }
